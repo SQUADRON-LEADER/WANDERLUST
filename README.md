@@ -3,7 +3,6 @@
 # 🌍 Wanderlust
 
 A full-stack travel listing and booking web application built using modern web technologies. Wanderlust allows users to explore destinations, create listings, and experience seamless travel planning with authentication, RESTful APIs, and dynamic UI rendering.
-
 ---
 
 ## 🚀 Overview
